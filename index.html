@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Masavar — Masa henüz kurulmadı, çok yakında</title>
+<meta name="description" content="Masavar çok yakında açılıyor. Mekânların sınırlı kontenjanla sunduğu fırsatları yakınında bul, uğra, kodunu söyle. Masa var. Uğra.">
+<meta name="theme-color" content="#C6F432">
+<link rel="canonical" href="https://masavar.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Masavar">
+<meta property="og:title" content="Masavar — Masa henüz kurulmadı">
+<meta property="og:description" content="Peçeteleri katlıyoruz. Masavar çok yakında. Masa var. Uğra.">
+<meta property="og:url" content="https://masavar.app/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23C6F432'/%3E%3Ccircle cx='50' cy='50' r='23' fill='%2314110F'/%3E%3Crect x='38' y='10' width='24' height='12' rx='5' fill='%2314110F'/%3E%3Crect x='38' y='78' width='24' height='12' rx='5' fill='%2314110F'/%3E%3Crect x='10' y='38' width='12' height='24' rx='5' fill='%2314110F'/%3E%3Crect x='78' y='38' width='12' height='24' rx='5' fill='%23fff' stroke='%2314110F' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F6F4EF;font-family:Inter,system-ui,sans-serif;color:#14110F;overflow-x:hidden}
+a{color:inherit}
+h1,h2{font-family:'Space Grotesk',sans-serif;margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:2px solid #14110F;border-radius:12px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:16px;text-decoration:none;box-shadow:4px 4px 0 #14110F;background:#5B3DF5;color:#fff}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 #14110F}
+.btn.lime{background:#C6F432;color:#14110F;min-height:44px}
+.card{border:2px solid #14110F;border-radius:20px;box-shadow:4px 4px 0 #14110F}
+.tape{background:repeating-linear-gradient(-45deg,#C6F432 0 22px,#14110F 22px 44px);height:28px;border-top:2px solid #14110F;border-bottom:2px solid #14110F}
+.wrap{max-width:1100px;margin:0 auto;padding-left:24px;padding-right:24px}
+header.wrap{padding-top:22px;padding-bottom:22px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:32px;letter-spacing:-1.4px;line-height:1}
+main.wrap{padding-top:24px;padding-bottom:72px;display:flex;flex-wrap:wrap;align-items:center;gap:48px}
+.l{flex:1 1 460px;min-width:0}
+.r{flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:18px}
+.pill{display:inline-block;background:#E4DDFF;border:2px solid #14110F;border-radius:999px;padding:6px 14px;font-weight:600;font-size:14px}
+h1{font-size:clamp(42px,7vw,80px);line-height:1;margin:20px 0;letter-spacing:-0.02em}
+h1 em{font-style:normal;background:#5B3DF5;color:#fff;padding:0 12px;border-radius:12px;display:inline-block;transform:rotate(-2deg)}
+.lead{font-size:19px;line-height:1.55;color:#5E5A55;margin:0 0 28px;max-width:520px}
+.note{font-size:14px;color:#5E5A55;margin:16px 0 0}
+.list{background:#fff;padding:22px 24px;transform:rotate(1.5deg)}
+.list h2{font-size:22px;margin-bottom:14px}
+.list ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;font-size:16px}
+.list li{display:flex;gap:12px;align-items:center}
+.box{flex:none;width:26px;height:26px;border-radius:8px;background:#C6F432;border:2px solid #14110F;display:flex;align-items:center;justify-content:center;font-weight:700}
+.box.wip{background:#FF7A59}.box.todo{background:#fff}
+.res{background:#E4DDFF;padding:20px 24px;transform:rotate(-1.5deg);display:flex;align-items:center;gap:16px}
+.chip{flex:none;width:56px;height:56px;border-radius:14px;background:#14110F;color:#C6F432;display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:13px;line-height:1.1;animation:wob 3s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes wob{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@media (prefers-reduced-motion:reduce){.chip{animation:none}}
+.res strong{font-family:'Space Grotesk',sans-serif;font-size:18px}
+.res div div{color:#5E5A55;font-size:15px;margin-top:2px}
+footer{background:#14110F;color:#F6F4EF;padding:28px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
+footer b{font-family:'Space Grotesk',sans-serif;font-size:20px;letter-spacing:-0.8px}
+footer b span{color:#C6F432;font-weight:500;letter-spacing:0}
+footer .c{color:#B9B4AC}
+</style>
+</head>
+<body>
+<div class="tape" aria-hidden="true"></div>
+
+<header class="wrap">
+  <a class="logo" href="/" aria-label="masavar ana sayfa">
+    <svg viewBox="0 0 100 100" width="44" height="44" aria-hidden="true"><circle cx="50" cy="50" r="23" fill="#14110F"/><rect x="38" y="10" width="24" height="12" rx="5" fill="#14110F"/><rect x="38" y="78" width="24" height="12" rx="5" fill="#14110F"/><rect x="10" y="38" width="12" height="24" rx="5" fill="#14110F"/><rect x="78" y="38" width="12" height="24" rx="5" fill="#C6F432" stroke="#14110F" stroke-width="3"/></svg>
+    masavar
+  </a>
+</header>
+
+<main class="wrap">
+  <div class="l">
+    <span class="pill">Yapım aşamasında</span>
+    <h1>Masa henüz <em>kurulmadı.</em></h1>
+    <p class="lead">Peçeteleri katlıyoruz, sandalyeleri hizalıyoruz. Masavar çok yakında açılıyor. Sen şimdilik kapıdan bakma, içeride bir şeyler pişiyor.</p>
+    <p class="note" style="margin-top:0">Uygulama hazır olunca indirme bağlantıları burada olacak.</p>
+  </div>
+  <div class="r">
+    <section class="card list" aria-labelledby="durum">
+      <h2 id="durum">Mutfaktan son durum</h2>
+      <ul>
+        <li><span class="box" aria-hidden="true">✓</span>Masalar silindi</li>
+        <li><span class="box" aria-hidden="true">✓</span>Çaylar demlendi</li>
+        <li><span class="box" aria-hidden="true">✓</span>Kontenjan sayıldı (bir kez daha)</li>
+        <li><span class="box wip" aria-hidden="true">…</span>Uygulama ütüleniyor</li>
+        <li><span class="box todo" aria-hidden="true"></span>Kurdele kesilecek</li>
+      </ul>
+    </section>
+    <div class="card res">
+      <div class="chip" aria-hidden="true">REZ.</div>
+      <div><strong>Senin için ayırdık.</strong><div>Masa var. Uğra. (Biraz sonra.)</div></div>
+    </div>
+  </div>
+</main>
+
+<div class="tape" aria-hidden="true"></div>
+<footer>
+  <div class="wrap">
+    <b>masavar <span>· Masa var. Uğra.</span></b>
+    <span class="c">© 2026 Masavar</span>
+  </div>
+</footer>
+</body>
+</html>
