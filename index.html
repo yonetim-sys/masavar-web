@@ -20,7 +20,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#F6F4EF;font-family:Inter,system-ui,sans-serif;color:#14110F;overflow-x:hidden}
+body{margin:0;background:#F6F4EF;font-family:Inter,system-ui,sans-serif;color:#14110F;overflow-x:hidden;min-height:100vh;display:flex;flex-direction:column}
+header.wrap,main.wrap{width:100%}
+main.wrap{flex:1 0 auto}
 a{color:inherit}
 h1,h2{font-family:'Space Grotesk',sans-serif;margin:0}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:2px solid #14110F;border-radius:12px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:16px;text-decoration:none;box-shadow:4px 4px 0 #14110F;background:#5B3DF5;color:#fff}
@@ -82,13 +84,13 @@ footer .c{color:#B9B4AC}
         <li><span class="box" aria-hidden="true">✓</span>Masalar silindi</li>
         <li><span class="box" aria-hidden="true">✓</span>Çaylar demlendi</li>
         <li><span class="box" aria-hidden="true">✓</span>Kontenjan sayıldı (bir kez daha)</li>
-        <li><span class="box wip" aria-hidden="true">…</span>Uygulama ütüleniyor</li>
+        <li><span class="box wip" aria-hidden="true">…</span>Uygulama son testlerde</li>
         <li><span class="box todo" aria-hidden="true"></span>Kurdele kesilecek</li>
       </ul>
     </section>
     <div class="card res">
       <div class="chip" aria-hidden="true">REZ.</div>
-      <div><strong>Senin için ayırdık.</strong><div>Masa var. Uğra. (Biraz sonra.)</div></div>
+      <div><strong>Fırsatlar seni bekliyor.</strong><div>Sandalyeler sıkıldı, bir şey planlıyorlar.</div><div>Masa var. Uğra. (Biraz sonra.)</div></div>
     </div>
   </div>
 </main>
